@@ -13,7 +13,7 @@
   <a href="https://os.nomu.store/"><strong>What do you want to make? ↗</strong></a>
 </p>
 
-<h3 align="center"><a href="https://nomu.store/catalogue" title="Explore the full catalogue"><img src="./assets/made-with-nomu.svg" width="345" alt="Made with Nomu"></a></h3>
+<h3 align="center"><a href="https://nomu.store/catalogue" title="Explore the full catalogue"><img src="./assets/made-with-nomu-logo.svg" width="345" alt="Made with Nomu"></a></h3>
 
 <p align="center">
   <a href="https://nomu.store/catalogue#events-team-track-jacket" title="Solana Foundation · Events Team Track Jacket"><picture><source media="(max-width: 560px)" srcset="./assets/solana.webp" width="43%"><img src="./assets/solana.webp" width="23%" alt="Solana Foundation · Events Team Track Jacket"></picture></a>
