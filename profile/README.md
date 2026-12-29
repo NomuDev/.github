@@ -34,7 +34,7 @@
   </p>
 </details>
 
-<h3 align="center"><a href="https://nomu.store/about" title="Meet the team"><img src="./assets/hello.svg" alt="Say hi" width="345"></a></h3>
+<h3 align="center"><a href="https://nomu.store/about" title="About Nomu"><img src="./assets/nomu-online.svg" alt="Nomu online" width="345"></a></h3>
 
 <p align="center">
   <a href="https://nomu.store/" title="Visit Nomu"><picture><source media="(max-width: 560px)" srcset="./assets/store.svg" width="40%"><img src="./assets/store.svg" alt="nomu.store" width="22%"></picture></a>
