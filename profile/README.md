@@ -10,7 +10,7 @@
 
 <p align="center">
   We make custom merch. Even&nbsp;the&nbsp;<a href="https://nomu.store/catalogue#limited-edition-solana-monkebubu-plush">tiny&nbsp;hoodie on this&nbsp;plushie</a>.<br>
-  <a href="https://os.nomu.store/"><strong>What do you want to make? ↗</strong></a>
+  <a href="https://nomu.store/"><strong>What do you want to make? ↗</strong></a>
 </p>
 
 <h3 align="center"><a href="https://nomu.store/catalogue" title="Explore the full catalogue"><img src="./assets/made-with-nomu-logo.svg" width="345" alt="Made with Nomu"></a></h3>
